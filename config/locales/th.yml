@@ -1,0 +1,5 @@
+th:
+  hello: "สวัสดี!"
+  language:
+    english: "English"
+    thai: "ไทย"

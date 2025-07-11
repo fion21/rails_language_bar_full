@@ -1,0 +1,12 @@
+<nav id="language_bar" class="language-bar">
+  <%= link_to t('language.english'),
+              url_for(locale: :en),
+              class: ('active' if I18n.locale == :en),
+              data: { turbo_stream: true },
+              method: :post %> |
+  <%= link_to t('language.thai'),
+              url_for(locale: :th),
+              class: ('active' if I18n.locale == :th),
+              data: { turbo_stream: true },
+              method: :post %>
+</nav>
